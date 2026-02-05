@@ -18,7 +18,7 @@ defusedxml==0.7.1
 einops==0.8.1
 executing @ file:///home/conda/feedstock_root/build_artifacts/executing_1756729339227/work
 fastjsonschema==2.21.2
-filelock==3.20.1
+filelock==3.20.3
 flake8==7.3.0
 fonttools==4.61.1
 fsspec==2025.12.0
