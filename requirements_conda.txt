@@ -100,7 +100,7 @@ PyYAML==6.0.3
 pyzmq @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_pyzmq_1757387012/work
 referencing==0.37.0
 regex==2025.11.3
-requests==2.32.5
+requests==2.33.0
 rpds-py==0.30.0
 safetensors==0.7.0
 scikit-learn==1.8.0
