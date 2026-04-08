@@ -119,7 +119,7 @@ torchvision==0.24.0
 tornado @ file:///home/conda/feedstock_root/build_artifacts/tornado_1765836374256/work
 tqdm==4.67.1
 traitlets @ file:///home/conda/feedstock_root/build_artifacts/traitlets_1733367359838/work
-transformers==4.57.3
+transformers==5.0.0rc3
 triton==3.5.0
 typing_extensions==4.15.0
 tzdata==2025.3
