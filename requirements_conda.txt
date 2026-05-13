@@ -50,7 +50,7 @@ mkl_fft @ file:///home/task_176159258761192/conda-bld/mkl_fft_1761592901799/work
 mkl_random @ file:///home/task_176159293348456/conda-bld/mkl_random_1761592947335/work
 mpmath==1.3.0
 nbclient==0.10.4
-nbconvert==7.16.6
+nbconvert==7.17.1
 nbformat==5.10.4
 nest_asyncio @ file:///home/conda/feedstock_root/build_artifacts/nest-asyncio_1733325553580/work
 networkx==3.6.1
